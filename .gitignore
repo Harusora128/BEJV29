@@ -1,7 +1,7 @@
-# IntelliJ IDEA
+# IntelliJ IDEA 파일
 .idea/
 *.iml
 
-# Compiled Class
+# Compiled Class 파일
 out/
 *.class
