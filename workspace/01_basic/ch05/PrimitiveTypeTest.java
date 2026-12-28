@@ -1,26 +1,56 @@
 package ch05;
 
 public class PrimitiveTypeTest {
-    public static void main(String[] args){
+    public static void main(String[] args) {
         int age;
 
         age = 25;
-        System.out.printf("age is %d\n", age);
+        System.out.println(age);
 
         age = 30;
-        System.out.printf("age is %d\n", age);
+        System.out.println(age);
 
         int score = 100;
-        System.out.printf("score is %d\n", score);
+        System.out.println(score);
 
         byte b = 127;
-        System.out.printf("b is %d\n", b);
+        System.out.println(b);
 
         short s = 10000;
-        System.out.printf("s is %d\n", s);
+        System.out.println(s);
 
         int num = 100000000;
-        System.out.printf("num is %d\n", num);
+        System.out.println(num);
+
+        long bigNum = 1000000000000L;
+        System.out.println(bigNum);
+
+        double pi = 3.1415926535;
+        System.out.println(pi);
+        System.out.println(pi * 5 * 5);
+        System.out.println(pi * 4 * 4);
+
+        float shortPi = 3.14f;
+        System.out.println(shortPi);
+
+        boolean isGood = true;
+        System.out.println(isGood);
+
+        boolean isMan = false;
+        System.out.println(isMan);
+
+        char grade = 'A';
+        System.out.println(grade);
+
+        String firstName = "멋쟁이";
+        String LastName = "사자처럼";
+        System.out.println(firstName);
+        System.out.println(LastName);
+        System.out.println(firstName + LastName);
+
+        final double PI = 3.1415926535;
+        System.out.println(PI * 5 * 5);
+        System.out.println(PI * 4 * 4);
     }
 }
 
