@@ -18,10 +18,10 @@ public class ScannerSolve {
         String name = scanner.nextLine(); // 조건 1) nextLine() 이용
 
         System.out.print("국어 점수: ");
-        int korean = scanner.nextInt(); // 조건 2) nexInt() 이용
+        int korean = scanner.nextInt(); // 조건 2) nextInt() 이용
 
         System.out.print("영어 점수: ");
-        int english = scanner.nextInt(); // 조건 2) nexInt() 이용
+        int english = scanner.nextInt(); // 조건 2) nextInt() 이용
 
         int total = korean + english;
         double avg = (double) total / 2.0;
