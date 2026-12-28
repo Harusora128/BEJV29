@@ -15,17 +15,18 @@ public class ScannerSolve {
 
         // 이곳에 코드를 작성하세요.
         System.out.print("이름: ");
-        String name = scanner.nextLine();
+        String name = scanner.nextLine(); // 조건 1) nextLine() 이용
 
         System.out.print("국어 점수: ");
-        int korean = scanner.nextInt();
+        int korean = scanner.nextInt(); // 조건 2) nexInt() 이용
 
         System.out.print("영어 점수: ");
-        int english = scanner.nextInt();
+        int english = scanner.nextInt(); // 조건 2) nexInt() 이용
 
         int total = korean + english;
         double avg = (double) total / 2.0;
-        
+
+        // 문제) 이름, 총점, 평균 출력(단, 평균은 소수 첫째 자리까지 출력한다.)
         System.out.printf("%s님의 총점: %d, 평균: %.1f", name, total, avg);
 
         scanner.close();
