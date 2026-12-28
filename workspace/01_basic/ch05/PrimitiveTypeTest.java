@@ -12,6 +12,15 @@ public class PrimitiveTypeTest {
 
         int score = 100;
         System.out.printf("score is %d\n", score);
+
+        byte b = 127;
+        System.out.printf("b is %d\n", b);
+
+        short s = 10000;
+        System.out.printf("s is %d\n", s);
+
+        int num = 100000000;
+        System.out.printf("num is %d\n", num);
     }
 }
 
