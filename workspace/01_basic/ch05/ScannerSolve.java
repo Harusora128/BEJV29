@@ -27,6 +27,7 @@ public class ScannerSolve {
         double avg = (double) total / 2.0;
 
         // 문제) 이름, 총점, 평균 출력(단, 평균은 소수 첫째 자리까지 출력한다.)
+        // 조건 3) System.out.printf() 이용
         System.out.printf("%s님의 총점: %d, 평균: %.1f", name, total, avg);
 
         scanner.close();
