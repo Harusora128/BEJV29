@@ -9,6 +9,9 @@ public class PrimitiveTypeTest {
 
         age = 30;
         System.out.printf("age is %d\n", age);
+
+        int score = 100;
+        System.out.printf("score is %d\n", score);
     }
 }
 
