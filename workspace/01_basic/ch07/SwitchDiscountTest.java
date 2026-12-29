@@ -7,7 +7,6 @@ package ch07;
  * D, 일반 등급, 0%
  */
 
-
 public class SwitchDiscountTest {
     public void main(String[] args) {
         int price = 10000;
