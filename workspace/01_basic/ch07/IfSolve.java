@@ -17,13 +17,13 @@ public class IfSolve {
 
         if (100 >= score && score >= 90) {
             ans = "A";
-        } else if (score >= 80) {
+        } else if (90 > score && score >= 80) {
             ans = "B";
-        } else if (score >= 70) {
+        } else if (80 > score && score >= 70) {
             ans = "C";
-        } else if (score >= 60) {
+        } else if (70 > score && score >= 60) {
             ans = "D";
-        } else if (score >= 0) {
+        } else if (60 > score && score >= 0) {
             ans = "F";
         }
 
