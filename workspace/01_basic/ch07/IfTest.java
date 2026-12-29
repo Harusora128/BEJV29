@@ -1,6 +1,6 @@
 package ch07;
 
-public class ifTest {
+public class IfTest {
     public void main(String[] args) {
         int num = 23;
 

@@ -1,6 +1,6 @@
 package ch07;
 
-public class ifLastDayTest {
+public class IfLastDayTest {
     public void main(String[] args) {
         int month = 4;
 
