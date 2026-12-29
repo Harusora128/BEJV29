@@ -61,7 +61,7 @@ public class SwitchTest {
             case 11:
                 System.out.println(month + "일의 마지막 날은 30일 입니다.");
                 break;
-            default:
+            case 2:
                 System.out.println(month + "일의 마지막 날은 28일 입니다.");
                 break;
         }
