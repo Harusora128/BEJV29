@@ -10,7 +10,6 @@ public class WhileTest {
 
         // Without while
 /*
-
         sum += current;
         System.out.printf("i: = %d, sum = %d\n", current, sum);
         current++;
@@ -31,7 +30,7 @@ public class WhileTest {
         System.out.printf("i: = %d, sum = %d\n", current, sum);
         current++;
 */
-        
+
         // With while
         while (current <= target) {
             sum += current;
