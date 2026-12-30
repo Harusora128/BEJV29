@@ -9,7 +9,9 @@ public class WhileTest {
         int sum = 0;
 
         while (current <= target) {
-            sum += current++;
+            sum += current;
+            System.out.printf("i: = %d, sum = %d\n", current, sum);
+            current++;
         }
 
         System.out.println(sum);
