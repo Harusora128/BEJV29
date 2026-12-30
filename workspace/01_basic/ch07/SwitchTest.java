@@ -81,6 +81,5 @@ public class SwitchTest {
                 System.out.println(month + "일의 마지막 날은 31일 입니다.");
                 break;
         }
-
     }
 }
